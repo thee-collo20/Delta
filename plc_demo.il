@@ -1,0 +1,7 @@
+LD   M1000
+TMR  T0 K10
+LD   T0
+ALT  M0
+LD   T0
+RST  T0
+END
